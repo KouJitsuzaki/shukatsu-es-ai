@@ -7,20 +7,24 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FILES = [
+    "SETUP.md",
+    "skills/00-jibunshi/SKILL.md",
     "skills/01-sozai-shuyaku/SKILL.md",
     "skills/02-profile/SKILL.md",
     "skills/03-kigyo-research/SKILL.md",
     "skills/04-kigyo-hyoka/SKILL.md",
     "skills/04-kigyo-hyoka/references/業界の見る所.md",
     "skills/05-es-chushaku/SKILL.md",
+    "skills/06-kekka-kaizen/SKILL.md",
     "templates/profile.md",
+    "templates/就活ノート.md",
 ]
 OUT = ROOT / "chatgpt/上げるファイル/就活ES支援_手順書_全工程.md"
 
 parts = [
     "# 就活ES支援 手順書（全工程）\n\n"
-    "このファイルは、工程1〜5の手順と、業界の見る所・プロフィールの型をまとめたもの。"
-    "指示文から参照される。\n"
+    "このファイルは、SETUP（全体の流れ）、工程0〜6の手順、業界の見る所、"
+    "プロフィールと就活ノートの型をまとめたもの。「セットアップして」と言われたら SETUP の章を上から順に実行する。\n"
 ]
 for f in FILES:
     text = (ROOT / f).read_text(encoding="utf-8")
