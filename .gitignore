@@ -1,0 +1,8 @@
+# 学生の個人データは上げない
+students/
+*.txt
+*.docx
+*.pdf
+.DS_Store
+desktop.ini
+__pycache__/
